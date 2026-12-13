@@ -137,7 +137,7 @@ window.INSTA_POSTS = [
     {
         "image": "Images/instagram/18075461288743721.jpg",
         "lien": "https://www.instagram.com/p/DeJkqygjHkN/",
-        "legende": "Français Voici mes règles et mon processus pour les commandes. Je suis ouverte à toute demande ou toute question. Je n'accepte pas non plus les références faites par IA, ça va a l'encontre de mes vale",
+        "legende": "🇫🇷Français Voici mes règles et mon processus pour les commandes. Je suis ouverte à toute demande ou toute question. Je n'accepte pas non plus les références faites par IA, ça va a l'encontre de mes ",
         "type": "carrousel",
         "date": "2026-10-06T10:30:06+0000",
         "epingle": 1
@@ -244,7 +244,7 @@ window.INSTA_POSTS = [
     {
         "image": "Images/instagram/18197928190367825.jpg",
         "lien": "https://www.instagram.com/p/DZ0r327CCPS/",
-        "legende": "3 juin 2026 : Bisexuel 1ère partie (vue verticale) Print 3 collection Pride : Bisexuel Pour le commander envoyer moi un mp : Nom : Prénom : Modèle : Bisexuel ——————————— First part (vu vertical) Print",
+        "legende": "🇫🇷 Français Print 3 collection Pride : Bisexuel (vue vertical) Pour le commander, envoyez-moi un MP en mentionnant le modèle. Modèle : Bisexuel (vertical) ________________ 🇬🇧 English Print 3 colle",
         "type": "image",
         "date": "2026-06-20T21:43:25+0000"
     },
